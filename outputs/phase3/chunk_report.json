@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-07-05T17:50:30.169189+00:00",
+  "source_pages_file": "outputs\\phase1\\pages.jsonl",
+  "source_entities_file": "outputs\\phase2\\structured_entities.json",
+  "total_chunks": 37,
+  "text_chunks": 26,
+  "table_chunks": 11,
+  "sections": {
+    "executive_summary": 4,
+    "company_overview": 4,
+    "service_descriptions": 14,
+    "data_requirements": 4,
+    "technical_approach": 2,
+    "implementation_roadmap": 3,
+    "pricing_and_engagement": 2,
+    "case_study": 2,
+    "contact_next_steps": 2
+  },
+  "avg_chunk_chars": 871.08
+}

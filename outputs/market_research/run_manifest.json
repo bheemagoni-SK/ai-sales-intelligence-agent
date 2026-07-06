@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-07-06T19:24:16.120253+00:00",
+  "topic": "Research the Indian automotive industry and identify OEMs, Tier-1 suppliers, and component manufacturers",
+  "refresh_market_data": false,
+  "ingestion": null,
+  "settings": {
+    "persist_dir": "outputs/phase4/chroma_db",
+    "handbook_collection": "xyz_handbook_chunks",
+    "market_collection": "india_auto_market_chunks",
+    "phase2_entities": "outputs/phase2/structured_entities.json",
+    "top_k": 8,
+    "min_confidence": 0.74,
+    "openai_model": "gpt-4o-mini",
+    "per_source_limit": 8
+  },
+  "artifacts": {
+    "report_json": "outputs\\market_research\\report.json",
+    "report_md": "outputs\\market_research\\report.md"
+  }
+}

@@ -1,0 +1,973 @@
+{
+  "generated_at": "2026-07-06T19:51:43.278509+00:00",
+  "top_n": 10,
+  "total_candidates": 17,
+  "selected": [
+    {
+      "company_name": "Motherson",
+      "company_type": "Tier-1 Supplier",
+      "ticker": "MOTHERSON.NS",
+      "scoring": {
+        "service_alignment_0_to_30": 15,
+        "urgency_0_to_25": 6,
+        "execution_readiness_0_to_20": 9,
+        "evidence_depth_0_to_15": 15,
+        "solution_match_0_to_10": 7,
+        "composite_score_0_to_100": 52,
+        "total_citations": 12,
+        "avg_citation_confidence": 0.835,
+        "gate_pass": true
+      },
+      "most_relevant_solution": "Supply-Chain Risk Prediction + Warranty Analytics",
+      "why_selected": "Selected due to scorecard strength and evidence-backed consulting fit.",
+      "relevant_consulting_solution": "Supply-Chain Risk Prediction + Warranty Analytics",
+      "expected_business_value": "Expected value: improved operational KPIs, risk reduction, and margin resilience.",
+      "why_strong_potential_customer": "Strong potential due to demonstrated business need and consultancy-solution alignment.",
+      "citations": [
+        {
+          "chunk_id": "india_auto_market_v1_c00066",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-posts-82-growth-reaches-$802-billion-in-fy2025-129645",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00018",
+          "citation_anchor": "https://www.ibef.org/industry/auto-components-presentation",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00017",
+          "citation_anchor": "https://www.ibef.org/industry/autocomponents-india",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00072",
+          "citation_anchor": "https://news.google.com/topics/CAAqIggKIhxDQkFTRHdvSkwyMHZNREUxYzIxbkVnSmxiaWdBUAE",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00065",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-grows-96-in-fy25-nearly-doubles-in-five-years-127398",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00047",
+          "citation_anchor": "https://www.siam.in/pressrelease-details.aspx?mpgid=48&pgidtrail=50&pid=591",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00008",
+          "citation_anchor": "company:Motherson",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00010",
+          "citation_anchor": "company:Sona BLW",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00012",
+          "citation_anchor": "company:Exide Industries",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00011",
+          "citation_anchor": "company:UNO Minda",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00009",
+          "citation_anchor": "company:Bharat Forge",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00004",
+          "citation_anchor": "company:Bajaj Auto",
+          "confidence": 0.84,
+          "section": "company_profile"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "company_name": "Maruti Suzuki",
+      "company_type": "OEM",
+      "ticker": "MARUTI.NS",
+      "scoring": {
+        "service_alignment_0_to_30": 8,
+        "urgency_0_to_25": 6,
+        "execution_readiness_0_to_20": 9,
+        "evidence_depth_0_to_15": 15,
+        "solution_match_0_to_10": 8,
+        "composite_score_0_to_100": 46,
+        "total_citations": 12,
+        "avg_citation_confidence": 0.835,
+        "gate_pass": true
+      },
+      "most_relevant_solution": "Warranty Analytics + Dealer & Field Service Intelligence",
+      "why_selected": "Selected due to scorecard strength and evidence-backed consulting fit.",
+      "relevant_consulting_solution": "Warranty Analytics + Dealer & Field Service Intelligence",
+      "expected_business_value": "Expected value: improved operational KPIs, risk reduction, and margin resilience.",
+      "why_strong_potential_customer": "Strong potential due to demonstrated business need and consultancy-solution alignment.",
+      "citations": [
+        {
+          "chunk_id": "india_auto_market_v1_c00017",
+          "citation_anchor": "https://www.ibef.org/industry/autocomponents-india",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00066",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-posts-82-growth-reaches-$802-billion-in-fy2025-129645",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00065",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-grows-96-in-fy25-nearly-doubles-in-five-years-127398",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00055",
+          "citation_anchor": "https://www.acma.in/uploads/otherdocmanager/Ind+performance+FY23+-final.pdf",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00018",
+          "citation_anchor": "https://www.ibef.org/industry/auto-components-presentation",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00031",
+          "citation_anchor": "https://economictimes.indiatimes.com/at-maruti-suzuki-electronic-flow-is-a-religion/articleshow/6951956.cms",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00001",
+          "citation_anchor": "company:Maruti Suzuki",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00004",
+          "citation_anchor": "company:Bajaj Auto",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00013",
+          "citation_anchor": "company:Amara Raja",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00012",
+          "citation_anchor": "company:Exide Industries",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00009",
+          "citation_anchor": "company:Bharat Forge",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00008",
+          "citation_anchor": "company:Motherson",
+          "confidence": 0.84,
+          "section": "company_profile"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "company_name": "Tata Motors",
+      "company_type": "OEM",
+      "ticker": "TATAMOTORS.NS",
+      "scoring": {
+        "service_alignment_0_to_30": 8,
+        "urgency_0_to_25": 6,
+        "execution_readiness_0_to_20": 9,
+        "evidence_depth_0_to_15": 15,
+        "solution_match_0_to_10": 8,
+        "composite_score_0_to_100": 46,
+        "total_citations": 12,
+        "avg_citation_confidence": 0.843,
+        "gate_pass": true
+      },
+      "most_relevant_solution": "Warranty Analytics + Dealer & Field Service Intelligence",
+      "why_selected": "Tata Motors demonstrates strong execution readiness and a deep evidence base, making them a viable candidate for our consulting solution.",
+      "relevant_consulting_solution": "Warranty Analytics + Dealer & Field Service Intelligence aligns well with their operational needs.",
+      "expected_business_value": "The solution is likely to enhance warranty management and improve dealer-service efficiency, driving potential revenue growth.",
+      "why_strong_potential_customer": "With a composite score of 46 and a high average citation confidence of 0.843, Tata Motors shows solid alignment with our services and a clear pathway for impactful deployment.",
+      "citations": [
+        {
+          "chunk_id": "india_auto_market_v1_c00018",
+          "citation_anchor": "https://www.ibef.org/industry/auto-components-presentation",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00017",
+          "citation_anchor": "https://www.ibef.org/industry/autocomponents-india",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00066",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-posts-82-growth-reaches-$802-billion-in-fy2025-129645",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00065",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-grows-96-in-fy25-nearly-doubles-in-five-years-127398",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00055",
+          "citation_anchor": "https://www.acma.in/uploads/otherdocmanager/Ind+performance+FY23+-final.pdf",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00047",
+          "citation_anchor": "https://www.siam.in/pressrelease-details.aspx?mpgid=48&pgidtrail=50&pid=591",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00008",
+          "citation_anchor": "company:Motherson",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00013",
+          "citation_anchor": "company:Amara Raja",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00004",
+          "citation_anchor": "company:Bajaj Auto",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00009",
+          "citation_anchor": "company:Bharat Forge",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00012",
+          "citation_anchor": "company:Exide Industries",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00001",
+          "citation_anchor": "company:Maruti Suzuki",
+          "confidence": 0.84,
+          "section": "company_profile"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "company_name": "Mahindra & Mahindra",
+      "company_type": "OEM",
+      "ticker": "M&M.NS",
+      "scoring": {
+        "service_alignment_0_to_30": 8,
+        "urgency_0_to_25": 6,
+        "execution_readiness_0_to_20": 9,
+        "evidence_depth_0_to_15": 15,
+        "solution_match_0_to_10": 8,
+        "composite_score_0_to_100": 46,
+        "total_citations": 12,
+        "avg_citation_confidence": 0.835,
+        "gate_pass": true
+      },
+      "most_relevant_solution": "Warranty Analytics + Dealer & Field Service Intelligence",
+      "why_selected": "Mahindra & Mahindra has strong execution readiness and a high evidence depth, indicating they are well-prepared and have demonstrated significant previous interest in relevant solutions.",
+      "relevant_consulting_solution": "Warranty Analytics + Dealer & Field Service Intelligence",
+      "expected_business_value": "The solution aligns well with their leadership in the electric vehicle market, potentially enhancing service efficiency and customer satisfaction.",
+      "why_strong_potential_customer": "As a leading automotive manufacturer with a substantial market share in EVs, Mahindra & Mahindra represents a significant opportunity for consultancy engagement.",
+      "citations": [
+        {
+          "chunk_id": "india_auto_market_v1_c00009",
+          "citation_anchor": "https://www.moneycontrol.com/automobile/tata-mahindra-dominate-india-s-mass-electric-car-market-as-global-rivals-struggle-to-catch-up-article-13964737.html",
+          "confidence": 0.88,
+          "section": "company_performance"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00066",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-posts-82-growth-reaches-$802-billion-in-fy2025-129645",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00018",
+          "citation_anchor": "https://www.ibef.org/industry/auto-components-presentation",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00065",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-grows-96-in-fy25-nearly-doubles-in-five-years-127398",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00050",
+          "citation_anchor": "https://www.acma.in/uploads/publication/research-studies/acma-report-sep-25.pdf",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00068",
+          "citation_anchor": "https://www.autocarpro.in/opinion-column/navigating-the-shifting-terrain-innovation-strategies-for-oem-success-in-indias-dynamic-car-market-125428",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00002",
+          "citation_anchor": "company:Mahindra & Mahindra",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00013",
+          "citation_anchor": "company:Amara Raja",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00008",
+          "citation_anchor": "company:Motherson",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00012",
+          "citation_anchor": "company:Exide Industries",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00004",
+          "citation_anchor": "company:Bajaj Auto",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00010",
+          "citation_anchor": "company:Sona BLW",
+          "confidence": 0.84,
+          "section": "company_profile"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "company_name": "Ashok Leyland",
+      "company_type": "OEM",
+      "ticker": "ASHOKLEY.NS",
+      "scoring": {
+        "service_alignment_0_to_30": 8,
+        "urgency_0_to_25": 6,
+        "execution_readiness_0_to_20": 9,
+        "evidence_depth_0_to_15": 15,
+        "solution_match_0_to_10": 8,
+        "composite_score_0_to_100": 46,
+        "total_citations": 12,
+        "avg_citation_confidence": 0.843,
+        "gate_pass": true
+      },
+      "most_relevant_solution": "Warranty Analytics + Dealer & Field Service Intelligence",
+      "why_selected": "Ashok Leyland has strong execution readiness and a high evidence depth score, indicating that they have a solid foundation for implementing the proposed solutions effectively.",
+      "relevant_consulting_solution": "Warranty Analytics + Dealer & Field Service Intelligence",
+      "expected_business_value": "The solution can optimize warranty claims and enhance dealer performance, leading to significant cost savings and improved customer satisfaction.",
+      "why_strong_potential_customer": "The company is classified as an OEM with a substantial number of citations and high average citation confidence, suggesting they are a credible and stable client with potential for long-term collaboration.",
+      "citations": [
+        {
+          "chunk_id": "india_auto_market_v1_c00017",
+          "citation_anchor": "https://www.ibef.org/industry/autocomponents-india",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00055",
+          "citation_anchor": "https://www.acma.in/uploads/otherdocmanager/Ind+performance+FY23+-final.pdf",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00018",
+          "citation_anchor": "https://www.ibef.org/industry/auto-components-presentation",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00065",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-grows-96-in-fy25-nearly-doubles-in-five-years-127398",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00066",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-posts-82-growth-reaches-$802-billion-in-fy2025-129645",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00047",
+          "citation_anchor": "https://www.siam.in/pressrelease-details.aspx?mpgid=48&pgidtrail=50&pid=591",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00003",
+          "citation_anchor": "company:Ashok Leyland",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00004",
+          "citation_anchor": "company:Bajaj Auto",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00012",
+          "citation_anchor": "company:Exide Industries",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00009",
+          "citation_anchor": "company:Bharat Forge",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00013",
+          "citation_anchor": "company:Amara Raja",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00011",
+          "citation_anchor": "company:UNO Minda",
+          "confidence": 0.84,
+          "section": "company_profile"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "company_name": "Bajaj Auto",
+      "company_type": "OEM",
+      "ticker": "BAJAJ-AUTO.NS",
+      "scoring": {
+        "service_alignment_0_to_30": 8,
+        "urgency_0_to_25": 6,
+        "execution_readiness_0_to_20": 9,
+        "evidence_depth_0_to_15": 15,
+        "solution_match_0_to_10": 8,
+        "composite_score_0_to_100": 46,
+        "total_citations": 12,
+        "avg_citation_confidence": 0.843,
+        "gate_pass": true
+      },
+      "most_relevant_solution": "Warranty Analytics + Dealer & Field Service Intelligence",
+      "why_selected": "Bajaj Auto has a strong execution readiness score and high evidence depth, indicating they are well-prepared and have substantial data for implementing the proposed solution.",
+      "relevant_consulting_solution": "Warranty Analytics + Dealer & Field Service Intelligence is tailored for optimizing service operations and enhancing customer satisfaction.",
+      "expected_business_value": "Improved service efficiency and customer retention through data-driven insights, leading to potential increase in warranties and service revenue.",
+      "why_strong_potential_customer": "The total citations and high average citation confidence reflect Bajaj Auto's established credibility and need for innovative solutions in their service processes.",
+      "citations": [
+        {
+          "chunk_id": "india_auto_market_v1_c00055",
+          "citation_anchor": "https://www.acma.in/uploads/otherdocmanager/Ind+performance+FY23+-final.pdf",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00066",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-posts-82-growth-reaches-$802-billion-in-fy2025-129645",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00052",
+          "citation_anchor": "https://www.acma.in/pdf/Ind+Presentation+FY24.pdf",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00018",
+          "citation_anchor": "https://www.ibef.org/industry/auto-components-presentation",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00017",
+          "citation_anchor": "https://www.ibef.org/industry/autocomponents-india",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00065",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-grows-96-in-fy25-nearly-doubles-in-five-years-127398",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00004",
+          "citation_anchor": "company:Bajaj Auto",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00009",
+          "citation_anchor": "company:Bharat Forge",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00013",
+          "citation_anchor": "company:Amara Raja",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00001",
+          "citation_anchor": "company:Maruti Suzuki",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00012",
+          "citation_anchor": "company:Exide Industries",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00003",
+          "citation_anchor": "company:Ashok Leyland",
+          "confidence": 0.84,
+          "section": "company_profile"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "company_name": "Eicher Motors",
+      "company_type": "OEM",
+      "ticker": "EICHERMOT.NS",
+      "scoring": {
+        "service_alignment_0_to_30": 8,
+        "urgency_0_to_25": 6,
+        "execution_readiness_0_to_20": 9,
+        "evidence_depth_0_to_15": 15,
+        "solution_match_0_to_10": 8,
+        "composite_score_0_to_100": 46,
+        "total_citations": 12,
+        "avg_citation_confidence": 0.835,
+        "gate_pass": true
+      },
+      "most_relevant_solution": "Warranty Analytics + Dealer & Field Service Intelligence",
+      "why_selected": "Selected due to scorecard strength and evidence-backed consulting fit.",
+      "relevant_consulting_solution": "Warranty Analytics + Dealer & Field Service Intelligence",
+      "expected_business_value": "Expected value: improved operational KPIs, risk reduction, and margin resilience.",
+      "why_strong_potential_customer": "Strong potential due to demonstrated business need and consultancy-solution alignment.",
+      "citations": [
+        {
+          "chunk_id": "india_auto_market_v1_c00065",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-grows-96-in-fy25-nearly-doubles-in-five-years-127398",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00047",
+          "citation_anchor": "https://www.siam.in/pressrelease-details.aspx?mpgid=48&pgidtrail=50&pid=591",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00072",
+          "citation_anchor": "https://news.google.com/topics/CAAqIggKIhxDQkFTRHdvSkwyMHZNREUxYzIxbkVnSmxiaWdBUAE",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00017",
+          "citation_anchor": "https://www.ibef.org/industry/autocomponents-india",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00066",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-posts-82-growth-reaches-$802-billion-in-fy2025-129645",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00018",
+          "citation_anchor": "https://www.ibef.org/industry/auto-components-presentation",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00005",
+          "citation_anchor": "company:Eicher Motors",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00012",
+          "citation_anchor": "company:Exide Industries",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00004",
+          "citation_anchor": "company:Bajaj Auto",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00009",
+          "citation_anchor": "company:Bharat Forge",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00011",
+          "citation_anchor": "company:UNO Minda",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00001",
+          "citation_anchor": "company:Maruti Suzuki",
+          "confidence": 0.84,
+          "section": "company_profile"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "company_name": "TVS Motor",
+      "company_type": "OEM",
+      "ticker": "TVSMOTOR.NS",
+      "scoring": {
+        "service_alignment_0_to_30": 8,
+        "urgency_0_to_25": 6,
+        "execution_readiness_0_to_20": 9,
+        "evidence_depth_0_to_15": 15,
+        "solution_match_0_to_10": 8,
+        "composite_score_0_to_100": 46,
+        "total_citations": 12,
+        "avg_citation_confidence": 0.835,
+        "gate_pass": true
+      },
+      "most_relevant_solution": "Warranty Analytics + Dealer & Field Service Intelligence",
+      "why_selected": "TVS Motor has a strong execution readiness and high evidence depth, indicating they are well-prepared to implement our solutions effectively.",
+      "relevant_consulting_solution": "Warranty Analytics + Dealer & Field Service Intelligence",
+      "expected_business_value": "By leveraging warranty analytics and service intelligence, TVS Motor can significantly improve its operational efficiency and customer satisfaction, leading to enhanced profitability.",
+      "why_strong_potential_customer": "With a solid composite score and high average citation confidence, TVS Motor demonstrates a strong capacity and willingness to engage in consulting services.",
+      "citations": [
+        {
+          "chunk_id": "india_auto_market_v1_c00072",
+          "citation_anchor": "https://news.google.com/topics/CAAqIggKIhxDQkFTRHdvSkwyMHZNREUxYzIxbkVnSmxiaWdBUAE",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00065",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-grows-96-in-fy25-nearly-doubles-in-five-years-127398",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00055",
+          "citation_anchor": "https://www.acma.in/uploads/otherdocmanager/Ind+performance+FY23+-final.pdf",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00017",
+          "citation_anchor": "https://www.ibef.org/industry/autocomponents-india",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00066",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-posts-82-growth-reaches-$802-billion-in-fy2025-129645",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00047",
+          "citation_anchor": "https://www.siam.in/pressrelease-details.aspx?mpgid=48&pgidtrail=50&pid=591",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00006",
+          "citation_anchor": "company:TVS Motor",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00011",
+          "citation_anchor": "company:UNO Minda",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00012",
+          "citation_anchor": "company:Exide Industries",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00009",
+          "citation_anchor": "company:Bharat Forge",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00004",
+          "citation_anchor": "company:Bajaj Auto",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00010",
+          "citation_anchor": "company:Sona BLW",
+          "confidence": 0.84,
+          "section": "company_profile"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "company_name": "OEMs in India",
+      "company_type": "OEM",
+      "ticker": "",
+      "scoring": {
+        "service_alignment_0_to_30": 8,
+        "urgency_0_to_25": 6,
+        "execution_readiness_0_to_20": 9,
+        "evidence_depth_0_to_15": 15,
+        "solution_match_0_to_10": 8,
+        "composite_score_0_to_100": 46,
+        "total_citations": 12,
+        "avg_citation_confidence": 0.818,
+        "gate_pass": true
+      },
+      "most_relevant_solution": "Warranty Analytics + Dealer & Field Service Intelligence",
+      "why_selected": "The composite score of 46 indicates a solid fit for consulting services, highlighted by high execution readiness and evidence depth, making OEMs in India a viable target.",
+      "relevant_consulting_solution": "Warranty Analytics + Dealer & Field Service Intelligence aligns well with their current needs and capacity for improvement.",
+      "expected_business_value": "Implementing the proposed solution is expected to enhance operational efficiency and customer satisfaction, leading to increased revenue potential.",
+      "why_strong_potential_customer": "The company has high scores in service alignment and execution readiness, demonstrating both the desire and ability to adopt new strategies effectively.",
+      "citations": [
+        {
+          "chunk_id": "india_auto_market_v1_c00067",
+          "citation_anchor": "https://www.autocarpro.in/opinion-blogs/tariffs-trade-and-transformation-how-indias-auto-component-industry-can-navigate-global-shifts-126359",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00069",
+          "citation_anchor": "https://www.autocarpro.in/news/india-poised-to-become-a-global-hub-for-automotive-component-manufacturing-116260",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00057",
+          "citation_anchor": "https://auto.economictimes.indiatimes.com/news/auto-components/indias-top-5-auto-component-suppliers-set-to-enter-the-global-top-100-list/46270043",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00028",
+          "citation_anchor": "https://auto.economictimes.indiatimes.com/news/auto-components/indias-top-5-auto-component-suppliers-set-to-enter-the-global-top-100-list/46270043",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00027",
+          "citation_anchor": "https://www.acma.in/uploads/docmanager/Globalization+Study+-+September+2018.pdf",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00065",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-grows-96-in-fy25-nearly-doubles-in-five-years-127398",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00012",
+          "citation_anchor": "company:Exide Industries",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00013",
+          "citation_anchor": "company:Amara Raja",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00009",
+          "citation_anchor": "company:Bharat Forge",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00003",
+          "citation_anchor": "company:Ashok Leyland",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00004",
+          "citation_anchor": "company:Bajaj Auto",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00001",
+          "citation_anchor": "company:Maruti Suzuki",
+          "confidence": 0.84,
+          "section": "company_profile"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "company_name": "Bosch",
+      "company_type": "Tier-1 Supplier",
+      "ticker": "BOSCHLTD.NS",
+      "scoring": {
+        "service_alignment_0_to_30": 8,
+        "urgency_0_to_25": 6,
+        "execution_readiness_0_to_20": 9,
+        "evidence_depth_0_to_15": 15,
+        "solution_match_0_to_10": 7,
+        "composite_score_0_to_100": 45,
+        "total_citations": 12,
+        "avg_citation_confidence": 0.843,
+        "gate_pass": true
+      },
+      "most_relevant_solution": "Supply-Chain Risk Prediction + Warranty Analytics",
+      "why_selected": "Bosch has a strong execution readiness score and the highest evidence depth among peers, indicating a robust foundation for implementing consulting services.",
+      "relevant_consulting_solution": "Supply-Chain Risk Prediction + Warranty Analytics addresses critical risks and optimizes warranty processes.",
+      "expected_business_value": "Implementing this solution is likely to enhance supply chain resilience and reduce costs associated with warranty claims, providing significant financial returns.",
+      "why_strong_potential_customer": "As a Tier-1 Supplier with a solid composite score and numerous citations, Bosch demonstrates a willingness and capability to invest in improvements, making them a promising candidate for consulting engagement.",
+      "citations": [
+        {
+          "chunk_id": "india_auto_market_v1_c00055",
+          "citation_anchor": "https://www.acma.in/uploads/otherdocmanager/Ind+performance+FY23+-final.pdf",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00052",
+          "citation_anchor": "https://www.acma.in/pdf/Ind+Presentation+FY24.pdf",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00017",
+          "citation_anchor": "https://www.ibef.org/industry/autocomponents-india",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00066",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-posts-82-growth-reaches-$802-billion-in-fy2025-129645",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00065",
+          "citation_anchor": "https://www.autocarpro.in/news/indias-auto-component-industry-grows-96-in-fy25-nearly-doubles-in-five-years-127398",
+          "confidence": 0.78,
+          "section": "market_news"
+        },
+        {
+          "chunk_id": "india_auto_market_v1_c00018",
+          "citation_anchor": "https://www.ibef.org/industry/auto-components-presentation",
+          "confidence": 0.88,
+          "section": "industry_trends"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00012",
+          "citation_anchor": "company:Exide Industries",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00009",
+          "citation_anchor": "company:Bharat Forge",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00011",
+          "citation_anchor": "company:UNO Minda",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00007",
+          "citation_anchor": "company:Bosch",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00004",
+          "citation_anchor": "company:Bajaj Auto",
+          "confidence": 0.84,
+          "section": "company_profile"
+        },
+        {
+          "chunk_id": "company_profiles_v1_c00010",
+          "citation_anchor": "company:Sona BLW",
+          "confidence": 0.84,
+          "section": "company_profile"
+        }
+      ],
+      "rank": 10
+    }
+  ],
+  "gate_summary": {
+    "min_citations": 2,
+    "min_confidence": 0.74,
+    "pass_count": 17,
+    "fail_count": 0
+  }
+}

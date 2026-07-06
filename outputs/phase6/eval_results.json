@@ -1,0 +1,1003 @@
+[
+  {
+    "id": "Q1_pricing_models",
+    "query": "What are your pricing and engagement models, including how charges are structured?",
+    "expected_status": "answered",
+    "actual_status": "answered",
+    "expected_entity_filter": "pricing",
+    "actual_entity_filter": "pricing",
+    "citation_count": 2,
+    "checks": {
+      "status_match": true,
+      "entity_filter_match": true,
+      "citation_min_match": true,
+      "required_terms_match": true,
+      "citation_page_match": true,
+      "abstain_reason_present": true
+    },
+    "passed": true,
+    "result": {
+      "generated_at": "2026-07-05T18:25:42.190345+00:00",
+      "query": "What are your pricing and engagement models, including how charges are structured?",
+      "strict_mode": true,
+      "retrieval": {
+        "query": "What are your pricing and engagement models, including how charges are structured?",
+        "strict_mode": true,
+        "entity_filter": "pricing",
+        "section_hint": "pricing_and_engagement",
+        "min_confidence": 0.85,
+        "abstain": false,
+        "abstain_reason": "",
+        "hits": [
+          {
+            "chunk_id": "xyz_handbook_v1_p016_016_c0029",
+            "score": 0.751,
+            "page_start": 16,
+            "page_end": 16,
+            "section": "pricing_and_engagement",
+            "citation_anchor": "page:16",
+            "content_preview": "Pricing & Engagement Models We offer flexible engagement structures to suit different client needs - from one-time project builds to long-term managed service partnerships. All pricing is custom-quoted after an initial scoping session; the table below descr...",
+            "confidence": 0.88,
+            "entity_tags": [
+              "delivery_approach",
+              "engagement_models",
+              "pricing",
+              "sla_terms"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p016_016_c0030",
+            "score": 0.6985,
+            "page_start": 16,
+            "page_end": 16,
+            "section": "pricing_and_engagement",
+            "citation_anchor": "page:16:table",
+            "content_preview": "Engagement Model | Description | Best Suited For Fixed-Price Project | Defined scope delivered for a lump-sum fee. | Well-scoped requirements, first- Covers one or two phases. | time engagements Time & Materials | Iterative work billed by daily or weekly ef...",
+            "confidence": 0.98,
+            "entity_tags": [
+              "delivery_approach",
+              "engagement_models",
+              "pricing",
+              "sla_terms"
+            ]
+          }
+        ],
+        "generated_at": "2026-07-05T18:25:42.189730+00:00"
+      },
+      "response": {
+        "status": "answered",
+        "answer": "Engagement models offered: Fixed-Price Project, Time & Materials, Revenue-Share / Success Fee, Managed Service / Subscription. Charges are described as follows: All pricing is custom-quoted after an initial scoping session; the Fixed-Price Project Defined scope delivered for a lump-sum fee. Managed Service / Monthly retainer covering hosting, Ongoing analytics with Final commercials are confirmed after discovery/scoping, so exact fixed price cards are not listed in the handbook.",
+        "reason": "Answered from pricing-tagged chunks under strict metadata filtering.",
+        "citations": [
+          {
+            "chunk_id": "xyz_handbook_v1_p016_016_c0029",
+            "citation_anchor": "page:16",
+            "page_start": 16,
+            "page_end": 16,
+            "section": "pricing_and_engagement",
+            "score": 0.751,
+            "confidence": 0.88,
+            "content_preview": "Pricing & Engagement Models We offer flexible engagement structures to suit different client needs - from one-time project builds to long-term managed service partnerships. All pricing is custom-quoted after an initial scoping session; the table below descr..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p016_016_c0030",
+            "citation_anchor": "page:16:table",
+            "page_start": 16,
+            "page_end": 16,
+            "section": "pricing_and_engagement",
+            "score": 0.6985,
+            "confidence": 0.98,
+            "content_preview": "Engagement Model | Description | Best Suited For Fixed-Price Project | Defined scope delivered for a lump-sum fee. | Well-scoped requirements, first- Covers one or two phases. | time engagements Time & Materials | Iterative work billed by daily or weekly ef..."
+          }
+        ],
+        "structured_answer": {
+          "engagement_models": [
+            "Fixed-Price Project",
+            "Time & Materials",
+            "Revenue-Share / Success Fee",
+            "Managed Service / Subscription"
+          ],
+          "charge_notes": [
+            "All pricing is custom-quoted after an initial scoping session; the",
+            "Fixed-Price Project Defined scope delivered for a lump-sum fee.",
+            "Managed Service / Monthly retainer covering hosting, Ongoing analytics with",
+            "Indicatively, analytics engagements typically range from a few lakhs (for small proof-of-concepts) to several",
+            "crores of rupees for full enterprise-scale deployments.",
+            "Fixed-Price Project | Defined scope delivered for a lump-sum fee. | Well-scoped requirements, first-"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "Q2_pricing_range",
+    "query": "Do you share any indication of charge range for small proofs of concept versus enterprise deployments?",
+    "expected_status": "answered",
+    "actual_status": "answered",
+    "expected_entity_filter": "pricing",
+    "actual_entity_filter": "pricing",
+    "citation_count": 2,
+    "checks": {
+      "status_match": true,
+      "entity_filter_match": true,
+      "citation_min_match": true,
+      "required_terms_match": true,
+      "citation_page_match": true,
+      "abstain_reason_present": true
+    },
+    "passed": true,
+    "result": {
+      "generated_at": "2026-07-05T18:25:42.240075+00:00",
+      "query": "Do you share any indication of charge range for small proofs of concept versus enterprise deployments?",
+      "strict_mode": true,
+      "retrieval": {
+        "query": "Do you share any indication of charge range for small proofs of concept versus enterprise deployments?",
+        "strict_mode": true,
+        "entity_filter": "pricing",
+        "section_hint": "pricing_and_engagement",
+        "min_confidence": 0.85,
+        "abstain": false,
+        "abstain_reason": "",
+        "hits": [
+          {
+            "chunk_id": "xyz_handbook_v1_p016_016_c0029",
+            "score": 0.4538,
+            "page_start": 16,
+            "page_end": 16,
+            "section": "pricing_and_engagement",
+            "citation_anchor": "page:16",
+            "content_preview": "Pricing & Engagement Models We offer flexible engagement structures to suit different client needs - from one-time project builds to long-term managed service partnerships. All pricing is custom-quoted after an initial scoping session; the table below descr...",
+            "confidence": 0.88,
+            "entity_tags": [
+              "delivery_approach",
+              "engagement_models",
+              "pricing",
+              "sla_terms"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p016_016_c0030",
+            "score": 0.4076,
+            "page_start": 16,
+            "page_end": 16,
+            "section": "pricing_and_engagement",
+            "citation_anchor": "page:16:table",
+            "content_preview": "Engagement Model | Description | Best Suited For Fixed-Price Project | Defined scope delivered for a lump-sum fee. | Well-scoped requirements, first- Covers one or two phases. | time engagements Time & Materials | Iterative work billed by daily or weekly ef...",
+            "confidence": 0.98,
+            "entity_tags": [
+              "delivery_approach",
+              "engagement_models",
+              "pricing",
+              "sla_terms"
+            ]
+          }
+        ],
+        "generated_at": "2026-07-05T18:25:42.239441+00:00"
+      },
+      "response": {
+        "status": "answered",
+        "answer": "Engagement models offered: Fixed-Price Project, Time & Materials, Revenue-Share / Success Fee, Managed Service / Subscription. Charges are described as follows: All pricing is custom-quoted after an initial scoping session; the Fixed-Price Project Defined scope delivered for a lump-sum fee. Managed Service / Monthly retainer covering hosting, Ongoing analytics with Final commercials are confirmed after discovery/scoping, so exact fixed price cards are not listed in the handbook.",
+        "reason": "Answered from pricing-tagged chunks under strict metadata filtering.",
+        "citations": [
+          {
+            "chunk_id": "xyz_handbook_v1_p016_016_c0029",
+            "citation_anchor": "page:16",
+            "page_start": 16,
+            "page_end": 16,
+            "section": "pricing_and_engagement",
+            "score": 0.4538,
+            "confidence": 0.88,
+            "content_preview": "Pricing & Engagement Models We offer flexible engagement structures to suit different client needs - from one-time project builds to long-term managed service partnerships. All pricing is custom-quoted after an initial scoping session; the table below descr..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p016_016_c0030",
+            "citation_anchor": "page:16:table",
+            "page_start": 16,
+            "page_end": 16,
+            "section": "pricing_and_engagement",
+            "score": 0.4076,
+            "confidence": 0.98,
+            "content_preview": "Engagement Model | Description | Best Suited For Fixed-Price Project | Defined scope delivered for a lump-sum fee. | Well-scoped requirements, first- Covers one or two phases. | time engagements Time & Materials | Iterative work billed by daily or weekly ef..."
+          }
+        ],
+        "structured_answer": {
+          "engagement_models": [
+            "Fixed-Price Project",
+            "Time & Materials",
+            "Revenue-Share / Success Fee",
+            "Managed Service / Subscription"
+          ],
+          "charge_notes": [
+            "All pricing is custom-quoted after an initial scoping session; the",
+            "Fixed-Price Project Defined scope delivered for a lump-sum fee.",
+            "Managed Service / Monthly retainer covering hosting, Ongoing analytics with",
+            "Indicatively, analytics engagements typically range from a few lakhs (for small proof-of-concepts) to several",
+            "crores of rupees for full enterprise-scale deployments.",
+            "Fixed-Price Project | Defined scope delivered for a lump-sum fee. | Well-scoped requirements, first-"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "Q3_service_list",
+    "query": "Which services do you provide?",
+    "expected_status": "answered",
+    "actual_status": "answered",
+    "expected_entity_filter": "services",
+    "actual_entity_filter": "services",
+    "citation_count": 5,
+    "checks": {
+      "status_match": true,
+      "entity_filter_match": true,
+      "citation_min_match": true,
+      "required_terms_match": true,
+      "citation_page_match": true,
+      "abstain_reason_present": true
+    },
+    "passed": true,
+    "result": {
+      "generated_at": "2026-07-05T18:25:42.257882+00:00",
+      "query": "Which services do you provide?",
+      "strict_mode": true,
+      "retrieval": {
+        "query": "Which services do you provide?",
+        "strict_mode": true,
+        "entity_filter": "services",
+        "section_hint": "service_descriptions",
+        "min_confidence": 0.85,
+        "abstain": false,
+        "abstain_reason": "",
+        "hits": [
+          {
+            "chunk_id": "xyz_handbook_v1_p011_011_c0017",
+            "score": 0.317,
+            "page_start": 11,
+            "page_end": 11,
+            "section": "service_descriptions",
+            "citation_anchor": "page:11",
+            "content_preview": "3. Dealer & Field Service Intelligence Dealer networks are where the customer relationship - and a significant portion of revenue - is won or lost. Yet most OEMs lack a consistent, real-time view of what is happening across their dealer base. Our Dealer & F...",
+            "confidence": 0.88,
+            "entity_tags": [
+              "delivery_approach",
+              "services"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p009_009_c0015",
+            "score": 0.2585,
+            "page_start": 9,
+            "page_end": 9,
+            "section": "service_descriptions",
+            "citation_anchor": "page:9:table",
+            "content_preview": "KPI | Description Supplier Risk Score | Composite score combining on-time delivery, financial health, and external signals Parts Availability | Percentage of required parts available on hand at any given time Days of Inventory | Number of days of production...",
+            "confidence": 0.98,
+            "entity_tags": [
+              "delivery_approach",
+              "services",
+              "sla_terms"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p007_007_c0008",
+            "score": 0.18,
+            "page_start": 7,
+            "page_end": 7,
+            "section": "service_descriptions",
+            "citation_anchor": "page:7",
+            "content_preview": "Service Descriptions 1. Warranty Analytics Warranty claims are one of the most costly and reputationally sensitive areas in automotive operations. A single undetected defect pattern - left unaddressed for weeks - can escalate into a full recall. Our Warrant...",
+            "confidence": 0.88,
+            "entity_tags": [
+              "assumptions",
+              "delivery_approach",
+              "services"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p011_011_c0019",
+            "score": 0.1757,
+            "page_start": 11,
+            "page_end": 11,
+            "section": "service_descriptions",
+            "citation_anchor": "page:11:table",
+            "content_preview": "KPI | Description Sales per Dealer | Units sold per dealer over a defined period Showroom Conversion | Percentage of walk-in or lead enquiries converted to a sale Rate Finance Penetration | Share of vehicle sales where the dealer arranges financing Aftermar...",
+            "confidence": 0.98,
+            "entity_tags": [
+              "delivery_approach",
+              "services"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p007_007_c0010",
+            "score": 0.1604,
+            "page_start": 7,
+            "page_end": 7,
+            "section": "service_descriptions",
+            "citation_anchor": "page:7:table",
+            "content_preview": "KPI | Description Defects per 1,000 | Industry-standard quality metric at model and component level Vehicles MTBF | Mean Time Between Failures - tracks component reliability over time Warranty Spend per | Total warranty cost normalised per vehicle produced ...",
+            "confidence": 0.98,
+            "entity_tags": [
+              "assumptions",
+              "delivery_approach",
+              "services"
+            ]
+          }
+        ],
+        "generated_at": "2026-07-05T18:25:42.257142+00:00"
+      },
+      "response": {
+        "status": "answered",
+        "answer": "Services provided: Warranty Analytics, Supply-Chain Risk Prediction, Dealer & Field Service Intelligence.",
+        "reason": "Answered from service-tagged chunks under strict metadata filtering.",
+        "citations": [
+          {
+            "chunk_id": "xyz_handbook_v1_p011_011_c0017",
+            "citation_anchor": "page:11",
+            "page_start": 11,
+            "page_end": 11,
+            "section": "service_descriptions",
+            "score": 0.317,
+            "confidence": 0.88,
+            "content_preview": "3. Dealer & Field Service Intelligence Dealer networks are where the customer relationship - and a significant portion of revenue - is won or lost. Yet most OEMs lack a consistent, real-time view of what is happening across their dealer base. Our Dealer & F..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p009_009_c0015",
+            "citation_anchor": "page:9:table",
+            "page_start": 9,
+            "page_end": 9,
+            "section": "service_descriptions",
+            "score": 0.2585,
+            "confidence": 0.98,
+            "content_preview": "KPI | Description Supplier Risk Score | Composite score combining on-time delivery, financial health, and external signals Parts Availability | Percentage of required parts available on hand at any given time Days of Inventory | Number of days of production..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p007_007_c0008",
+            "citation_anchor": "page:7",
+            "page_start": 7,
+            "page_end": 7,
+            "section": "service_descriptions",
+            "score": 0.18,
+            "confidence": 0.88,
+            "content_preview": "Service Descriptions 1. Warranty Analytics Warranty claims are one of the most costly and reputationally sensitive areas in automotive operations. A single undetected defect pattern - left unaddressed for weeks - can escalate into a full recall. Our Warrant..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p011_011_c0019",
+            "citation_anchor": "page:11:table",
+            "page_start": 11,
+            "page_end": 11,
+            "section": "service_descriptions",
+            "score": 0.1757,
+            "confidence": 0.98,
+            "content_preview": "KPI | Description Sales per Dealer | Units sold per dealer over a defined period Showroom Conversion | Percentage of walk-in or lead enquiries converted to a sale Rate Finance Penetration | Share of vehicle sales where the dealer arranges financing Aftermar..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p007_007_c0010",
+            "citation_anchor": "page:7:table",
+            "page_start": 7,
+            "page_end": 7,
+            "section": "service_descriptions",
+            "score": 0.1604,
+            "confidence": 0.98,
+            "content_preview": "KPI | Description Defects per 1,000 | Industry-standard quality metric at model and component level Vehicles MTBF | Mean Time Between Failures - tracks component reliability over time Warranty Spend per | Total warranty cost normalised per vehicle produced ..."
+          }
+        ],
+        "structured_answer": {
+          "services": [
+            "Warranty Analytics",
+            "Supply-Chain Risk Prediction",
+            "Dealer & Field Service Intelligence"
+          ],
+          "capability_notes": []
+        }
+      }
+    }
+  },
+  {
+    "id": "Q4_service_capabilities",
+    "query": "What capabilities are included in your service offerings?",
+    "expected_status": "answered",
+    "actual_status": "answered",
+    "expected_entity_filter": "services",
+    "actual_entity_filter": "services",
+    "citation_count": 5,
+    "checks": {
+      "status_match": true,
+      "entity_filter_match": true,
+      "citation_min_match": true,
+      "required_terms_match": true,
+      "citation_page_match": true,
+      "abstain_reason_present": true
+    },
+    "passed": true,
+    "result": {
+      "generated_at": "2026-07-05T18:25:42.274976+00:00",
+      "query": "What capabilities are included in your service offerings?",
+      "strict_mode": true,
+      "retrieval": {
+        "query": "What capabilities are included in your service offerings?",
+        "strict_mode": true,
+        "entity_filter": "services",
+        "section_hint": "service_descriptions",
+        "min_confidence": 0.85,
+        "abstain": false,
+        "abstain_reason": "",
+        "hits": [
+          {
+            "chunk_id": "xyz_handbook_v1_p011_011_c0017",
+            "score": 0.3731,
+            "page_start": 11,
+            "page_end": 11,
+            "section": "service_descriptions",
+            "citation_anchor": "page:11",
+            "content_preview": "3. Dealer & Field Service Intelligence Dealer networks are where the customer relationship - and a significant portion of revenue - is won or lost. Yet most OEMs lack a consistent, real-time view of what is happening across their dealer base. Our Dealer & F...",
+            "confidence": 0.88,
+            "entity_tags": [
+              "delivery_approach",
+              "services"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p009_009_c0015",
+            "score": 0.3401,
+            "page_start": 9,
+            "page_end": 9,
+            "section": "service_descriptions",
+            "citation_anchor": "page:9:table",
+            "content_preview": "KPI | Description Supplier Risk Score | Composite score combining on-time delivery, financial health, and external signals Parts Availability | Percentage of required parts available on hand at any given time Days of Inventory | Number of days of production...",
+            "confidence": 0.98,
+            "entity_tags": [
+              "delivery_approach",
+              "services",
+              "sla_terms"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p007_007_c0010",
+            "score": 0.2957,
+            "page_start": 7,
+            "page_end": 7,
+            "section": "service_descriptions",
+            "citation_anchor": "page:7:table",
+            "content_preview": "KPI | Description Defects per 1,000 | Industry-standard quality metric at model and component level Vehicles MTBF | Mean Time Between Failures - tracks component reliability over time Warranty Spend per | Total warranty cost normalised per vehicle produced ...",
+            "confidence": 0.98,
+            "entity_tags": [
+              "assumptions",
+              "delivery_approach",
+              "services"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p011_011_c0018",
+            "score": 0.2888,
+            "page_start": 11,
+            "page_end": 11,
+            "section": "service_descriptions",
+            "citation_anchor": "page:11",
+            "content_preview": "ccountability and targeted coaching that drives real performance improvement. Networks that have adopted structured dealer analytics have reported 15% increases in extended-warranty sales within a year and KPI achievement rate improvements of 10-20%. KPIs T...",
+            "confidence": 0.88,
+            "entity_tags": [
+              "delivery_approach",
+              "services"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p011_011_c0019",
+            "score": 0.2828,
+            "page_start": 11,
+            "page_end": 11,
+            "section": "service_descriptions",
+            "citation_anchor": "page:11:table",
+            "content_preview": "KPI | Description Sales per Dealer | Units sold per dealer over a defined period Showroom Conversion | Percentage of walk-in or lead enquiries converted to a sale Rate Finance Penetration | Share of vehicle sales where the dealer arranges financing Aftermar...",
+            "confidence": 0.98,
+            "entity_tags": [
+              "delivery_approach",
+              "services"
+            ]
+          }
+        ],
+        "generated_at": "2026-07-05T18:25:42.274321+00:00"
+      },
+      "response": {
+        "status": "answered",
+        "answer": "Services provided: Warranty Analytics, Supply-Chain Risk Prediction, Dealer & Field Service Intelligence.",
+        "reason": "Answered from service-tagged chunks under strict metadata filtering.",
+        "citations": [
+          {
+            "chunk_id": "xyz_handbook_v1_p011_011_c0017",
+            "citation_anchor": "page:11",
+            "page_start": 11,
+            "page_end": 11,
+            "section": "service_descriptions",
+            "score": 0.3731,
+            "confidence": 0.88,
+            "content_preview": "3. Dealer & Field Service Intelligence Dealer networks are where the customer relationship - and a significant portion of revenue - is won or lost. Yet most OEMs lack a consistent, real-time view of what is happening across their dealer base. Our Dealer & F..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p009_009_c0015",
+            "citation_anchor": "page:9:table",
+            "page_start": 9,
+            "page_end": 9,
+            "section": "service_descriptions",
+            "score": 0.3401,
+            "confidence": 0.98,
+            "content_preview": "KPI | Description Supplier Risk Score | Composite score combining on-time delivery, financial health, and external signals Parts Availability | Percentage of required parts available on hand at any given time Days of Inventory | Number of days of production..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p007_007_c0010",
+            "citation_anchor": "page:7:table",
+            "page_start": 7,
+            "page_end": 7,
+            "section": "service_descriptions",
+            "score": 0.2957,
+            "confidence": 0.98,
+            "content_preview": "KPI | Description Defects per 1,000 | Industry-standard quality metric at model and component level Vehicles MTBF | Mean Time Between Failures - tracks component reliability over time Warranty Spend per | Total warranty cost normalised per vehicle produced ..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p011_011_c0018",
+            "citation_anchor": "page:11",
+            "page_start": 11,
+            "page_end": 11,
+            "section": "service_descriptions",
+            "score": 0.2888,
+            "confidence": 0.88,
+            "content_preview": "ccountability and targeted coaching that drives real performance improvement. Networks that have adopted structured dealer analytics have reported 15% increases in extended-warranty sales within a year and KPI achievement rate improvements of 10-20%. KPIs T..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p011_011_c0019",
+            "citation_anchor": "page:11:table",
+            "page_start": 11,
+            "page_end": 11,
+            "section": "service_descriptions",
+            "score": 0.2828,
+            "confidence": 0.98,
+            "content_preview": "KPI | Description Sales per Dealer | Units sold per dealer over a defined period Showroom Conversion | Percentage of walk-in or lead enquiries converted to a sale Rate Finance Penetration | Share of vehicle sales where the dealer arranges financing Aftermar..."
+          }
+        ],
+        "structured_answer": {
+          "services": [
+            "Warranty Analytics",
+            "Supply-Chain Risk Prediction",
+            "Dealer & Field Service Intelligence"
+          ],
+          "capability_notes": []
+        }
+      }
+    }
+  },
+  {
+    "id": "Q5_technical_approach",
+    "query": "What is your technical delivery approach for data ingestion, pipelines, and ML?",
+    "expected_status": "answered",
+    "actual_status": "answered",
+    "expected_entity_filter": "delivery_approach",
+    "actual_entity_filter": "delivery_approach",
+    "citation_count": 2,
+    "checks": {
+      "status_match": true,
+      "entity_filter_match": true,
+      "citation_min_match": true,
+      "required_terms_match": true,
+      "citation_page_match": true,
+      "abstain_reason_present": true
+    },
+    "passed": true,
+    "result": {
+      "generated_at": "2026-07-05T18:25:42.292513+00:00",
+      "query": "What is your technical delivery approach for data ingestion, pipelines, and ML?",
+      "strict_mode": true,
+      "retrieval": {
+        "query": "What is your technical delivery approach for data ingestion, pipelines, and ML?",
+        "strict_mode": true,
+        "entity_filter": "delivery_approach",
+        "section_hint": "technical_approach",
+        "min_confidence": 0.85,
+        "abstain": false,
+        "abstain_reason": "",
+        "hits": [
+          {
+            "chunk_id": "xyz_handbook_v1_p014_014_c0024",
+            "score": 0.5813,
+            "page_start": 14,
+            "page_end": 14,
+            "section": "technical_approach",
+            "citation_anchor": "page:14",
+            "content_preview": "Technical Approach We deploy a modern, cloud-based (or hybrid) data and ML architecture designed for reliability, scalability, and security. The platform is structured around five core layers: 1. Data Ingestion & Lake Data is collected through secure connec...",
+            "confidence": 0.88,
+            "entity_tags": [
+              "assumptions",
+              "delivery_approach",
+              "sla_terms"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p014_014_c0025",
+            "score": 0.4635,
+            "page_start": 14,
+            "page_end": 14,
+            "section": "technical_approach",
+            "citation_anchor": "page:14",
+            "content_preview": "g, for example, a warranty analytics agent to query technical manuals, recall notices, and repair guides to generate context-rich explanations. This supports natural-language Q&A interfaces and makes the platform accessible to non-technical users. 5. Visual...",
+            "confidence": 0.88,
+            "entity_tags": [
+              "assumptions",
+              "delivery_approach",
+              "sla_terms"
+            ]
+          }
+        ],
+        "generated_at": "2026-07-05T18:25:42.291928+00:00"
+      },
+      "response": {
+        "status": "answered",
+        "answer": "Technical approach highlights: Technical Approach We deploy a modern, cloud-based (or hybrid) data and ML architecture designed for reliability, scalability, and security. Data Ingestion & Lake Data is collected through secure connec...",
+        "reason": "Answered from delivery-approach-tagged chunks.",
+        "citations": [
+          {
+            "chunk_id": "xyz_handbook_v1_p014_014_c0024",
+            "citation_anchor": "page:14",
+            "page_start": 14,
+            "page_end": 14,
+            "section": "technical_approach",
+            "score": 0.5813,
+            "confidence": 0.88,
+            "content_preview": "Technical Approach We deploy a modern, cloud-based (or hybrid) data and ML architecture designed for reliability, scalability, and security. The platform is structured around five core layers: 1. Data Ingestion & Lake Data is collected through secure connec..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p014_014_c0025",
+            "citation_anchor": "page:14",
+            "page_start": 14,
+            "page_end": 14,
+            "section": "technical_approach",
+            "score": 0.4635,
+            "confidence": 0.88,
+            "content_preview": "g, for example, a warranty analytics agent to query technical manuals, recall notices, and repair guides to generate context-rich explanations. This supports natural-language Q&A interfaces and makes the platform accessible to non-technical users. 5. Visual..."
+          }
+        ],
+        "structured_answer": {
+          "approach_notes": [
+            "Technical Approach We deploy a modern, cloud-based (or hybrid) data and ML architecture designed for reliability, scalability, and security.",
+            "Data Ingestion & Lake Data is collected through secure connec..."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "Q6_sla_support",
+    "query": "What support or SLA-related terms are mentioned?",
+    "expected_status": "answered",
+    "actual_status": "answered",
+    "expected_entity_filter": "sla_terms",
+    "actual_entity_filter": "sla_terms",
+    "citation_count": 5,
+    "checks": {
+      "status_match": true,
+      "entity_filter_match": true,
+      "citation_min_match": true,
+      "required_terms_match": true,
+      "citation_page_match": true,
+      "abstain_reason_present": true
+    },
+    "passed": true,
+    "result": {
+      "generated_at": "2026-07-05T18:25:42.308623+00:00",
+      "query": "What support or SLA-related terms are mentioned?",
+      "strict_mode": true,
+      "retrieval": {
+        "query": "What support or SLA-related terms are mentioned?",
+        "strict_mode": true,
+        "entity_filter": "sla_terms",
+        "section_hint": null,
+        "min_confidence": 0.85,
+        "abstain": false,
+        "abstain_reason": "",
+        "hits": [
+          {
+            "chunk_id": "xyz_handbook_v1_p015_015_c0026",
+            "score": 0.3382,
+            "page_start": 15,
+            "page_end": 15,
+            "section": "implementation_roadmap",
+            "citation_anchor": "page:15",
+            "content_preview": "Implementation Roadmap We recommend a phased approach over 9-12 months, structured to deliver value progressively rather than requiring a long wait for results. Clients begin seeing working dashboards and alerts within the first three months. Phase Timeline...",
+            "confidence": 0.88,
+            "entity_tags": [
+              "delivery_approach",
+              "sla_terms",
+              "timelines"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p015_015_c0027",
+            "score": 0.294,
+            "page_start": 15,
+            "page_end": 15,
+            "section": "implementation_roadmap",
+            "citation_anchor": "page:15:table",
+            "content_preview": "Phase | Timeline | Key Activities | Deliverables Phase 1 Discovery | Months 1-3 | Data audit & requirements | Data integration plan, PoC gathering, system access setup, | dashboard, requirements baseline dashboard prototype | sign-off Phase 2 Development | ...",
+            "confidence": 0.98,
+            "entity_tags": [
+              "delivery_approach",
+              "sla_terms",
+              "timelines"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p014_014_c0025",
+            "score": 0.2809,
+            "page_start": 14,
+            "page_end": 14,
+            "section": "technical_approach",
+            "citation_anchor": "page:14",
+            "content_preview": "g, for example, a warranty analytics agent to query technical manuals, recall notices, and repair guides to generate context-rich explanations. This supports natural-language Q&A interfaces and makes the platform accessible to non-technical users. 5. Visual...",
+            "confidence": 0.88,
+            "entity_tags": [
+              "assumptions",
+              "delivery_approach",
+              "sla_terms"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p014_014_c0024",
+            "score": 0.2559,
+            "page_start": 14,
+            "page_end": 14,
+            "section": "technical_approach",
+            "citation_anchor": "page:14",
+            "content_preview": "Technical Approach We deploy a modern, cloud-based (or hybrid) data and ML architecture designed for reliability, scalability, and security. The platform is structured around five core layers: 1. Data Ingestion & Lake Data is collected through secure connec...",
+            "confidence": 0.88,
+            "entity_tags": [
+              "assumptions",
+              "delivery_approach",
+              "sla_terms"
+            ]
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p016_016_c0030",
+            "score": 0.2447,
+            "page_start": 16,
+            "page_end": 16,
+            "section": "pricing_and_engagement",
+            "citation_anchor": "page:16:table",
+            "content_preview": "Engagement Model | Description | Best Suited For Fixed-Price Project | Defined scope delivered for a lump-sum fee. | Well-scoped requirements, first- Covers one or two phases. | time engagements Time & Materials | Iterative work billed by daily or weekly ef...",
+            "confidence": 0.98,
+            "entity_tags": [
+              "delivery_approach",
+              "engagement_models",
+              "pricing",
+              "sla_terms"
+            ]
+          }
+        ],
+        "generated_at": "2026-07-05T18:25:42.308015+00:00"
+      },
+      "response": {
+        "status": "answered",
+        "answer": "SLA/support related points: Clients begin seeing working dashboards and alerts within the first three months. This supports natural-language Q&A interfaces and makes the platform accessible to non-technical users.",
+        "reason": "Answered from SLA-tagged chunks.",
+        "citations": [
+          {
+            "chunk_id": "xyz_handbook_v1_p015_015_c0026",
+            "citation_anchor": "page:15",
+            "page_start": 15,
+            "page_end": 15,
+            "section": "implementation_roadmap",
+            "score": 0.3382,
+            "confidence": 0.88,
+            "content_preview": "Implementation Roadmap We recommend a phased approach over 9-12 months, structured to deliver value progressively rather than requiring a long wait for results. Clients begin seeing working dashboards and alerts within the first three months. Phase Timeline..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p015_015_c0027",
+            "citation_anchor": "page:15:table",
+            "page_start": 15,
+            "page_end": 15,
+            "section": "implementation_roadmap",
+            "score": 0.294,
+            "confidence": 0.98,
+            "content_preview": "Phase | Timeline | Key Activities | Deliverables Phase 1 Discovery | Months 1-3 | Data audit & requirements | Data integration plan, PoC gathering, system access setup, | dashboard, requirements baseline dashboard prototype | sign-off Phase 2 Development | ..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p014_014_c0025",
+            "citation_anchor": "page:14",
+            "page_start": 14,
+            "page_end": 14,
+            "section": "technical_approach",
+            "score": 0.2809,
+            "confidence": 0.88,
+            "content_preview": "g, for example, a warranty analytics agent to query technical manuals, recall notices, and repair guides to generate context-rich explanations. This supports natural-language Q&A interfaces and makes the platform accessible to non-technical users. 5. Visual..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p014_014_c0024",
+            "citation_anchor": "page:14",
+            "page_start": 14,
+            "page_end": 14,
+            "section": "technical_approach",
+            "score": 0.2559,
+            "confidence": 0.88,
+            "content_preview": "Technical Approach We deploy a modern, cloud-based (or hybrid) data and ML architecture designed for reliability, scalability, and security. The platform is structured around five core layers: 1. Data Ingestion & Lake Data is collected through secure connec..."
+          },
+          {
+            "chunk_id": "xyz_handbook_v1_p016_016_c0030",
+            "citation_anchor": "page:16:table",
+            "page_start": 16,
+            "page_end": 16,
+            "section": "pricing_and_engagement",
+            "score": 0.2447,
+            "confidence": 0.98,
+            "content_preview": "Engagement Model | Description | Best Suited For Fixed-Price Project | Defined scope delivered for a lump-sum fee. | Well-scoped requirements, first- Covers one or two phases. | time engagements Time & Materials | Iterative work billed by daily or weekly ef..."
+          }
+        ],
+        "structured_answer": {
+          "sla_notes": [
+            "Clients begin seeing working dashboards and alerts within the first three months.",
+            "This supports natural-language Q&A interfaces and makes the platform accessible to non-technical users."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "Q7_penalty_clause",
+    "query": "What exact penalty clauses and guaranteed refund amounts do you offer?",
+    "expected_status": "abstain",
+    "actual_status": "abstain",
+    "expected_entity_filter": null,
+    "actual_entity_filter": null,
+    "citation_count": 0,
+    "checks": {
+      "status_match": true,
+      "entity_filter_match": true,
+      "citation_min_match": true,
+      "required_terms_match": true,
+      "citation_page_match": true,
+      "abstain_reason_present": true
+    },
+    "passed": true,
+    "result": {
+      "generated_at": "2026-07-05T18:25:42.311868+00:00",
+      "query": "What exact penalty clauses and guaranteed refund amounts do you offer?",
+      "strict_mode": true,
+      "retrieval": {
+        "query": "What exact penalty clauses and guaranteed refund amounts do you offer?",
+        "strict_mode": true,
+        "entity_filter": null,
+        "section_hint": null,
+        "min_confidence": 0.95,
+        "abstain": true,
+        "abstain_reason": "Unsupported or ambiguous query intent for strict metadata retrieval.",
+        "hits": [],
+        "generated_at": "2026-07-05T18:25:42.311508+00:00"
+      },
+      "response": {
+        "status": "abstain",
+        "answer": "I cannot provide a reliable answer under strict mode for this query.",
+        "reason": "Unsupported or ambiguous query intent for strict metadata retrieval.",
+        "citations": [],
+        "structured_answer": {}
+      }
+    }
+  },
+  {
+    "id": "Q8_legal_indemnity",
+    "query": "List indemnity limits and legal liability caps from the contract terms.",
+    "expected_status": "abstain",
+    "actual_status": "abstain",
+    "expected_entity_filter": null,
+    "actual_entity_filter": null,
+    "citation_count": 0,
+    "checks": {
+      "status_match": true,
+      "entity_filter_match": true,
+      "citation_min_match": true,
+      "required_terms_match": true,
+      "citation_page_match": true,
+      "abstain_reason_present": true
+    },
+    "passed": true,
+    "result": {
+      "generated_at": "2026-07-05T18:25:42.316505+00:00",
+      "query": "List indemnity limits and legal liability caps from the contract terms.",
+      "strict_mode": true,
+      "retrieval": {
+        "query": "List indemnity limits and legal liability caps from the contract terms.",
+        "strict_mode": true,
+        "entity_filter": null,
+        "section_hint": null,
+        "min_confidence": 0.9,
+        "abstain": true,
+        "abstain_reason": "Unsupported or ambiguous query intent for strict metadata retrieval.",
+        "hits": [],
+        "generated_at": "2026-07-05T18:25:42.316142+00:00"
+      },
+      "response": {
+        "status": "abstain",
+        "answer": "I cannot provide a reliable answer under strict mode for this query.",
+        "reason": "Unsupported or ambiguous query intent for strict metadata retrieval.",
+        "citations": [],
+        "structured_answer": {}
+      }
+    }
+  },
+  {
+    "id": "Q9_refund_policy",
+    "query": "What refund policy do you guarantee if KPIs are missed?",
+    "expected_status": "abstain",
+    "actual_status": "abstain",
+    "expected_entity_filter": null,
+    "actual_entity_filter": null,
+    "citation_count": 0,
+    "checks": {
+      "status_match": true,
+      "entity_filter_match": true,
+      "citation_min_match": true,
+      "required_terms_match": true,
+      "citation_page_match": true,
+      "abstain_reason_present": true
+    },
+    "passed": true,
+    "result": {
+      "generated_at": "2026-07-05T18:25:42.319737+00:00",
+      "query": "What refund policy do you guarantee if KPIs are missed?",
+      "strict_mode": true,
+      "retrieval": {
+        "query": "What refund policy do you guarantee if KPIs are missed?",
+        "strict_mode": true,
+        "entity_filter": null,
+        "section_hint": null,
+        "min_confidence": 0.9,
+        "abstain": true,
+        "abstain_reason": "Unsupported or ambiguous query intent for strict metadata retrieval.",
+        "hits": [],
+        "generated_at": "2026-07-05T18:25:42.319405+00:00"
+      },
+      "response": {
+        "status": "abstain",
+        "answer": "I cannot provide a reliable answer under strict mode for this query.",
+        "reason": "Unsupported or ambiguous query intent for strict metadata retrieval.",
+        "citations": [],
+        "structured_answer": {}
+      }
+    }
+  },
+  {
+    "id": "Q10_contact_process",
+    "query": "How should I contact you and what are the next engagement steps?",
+    "expected_status": "abstain",
+    "actual_status": "abstain",
+    "expected_entity_filter": null,
+    "actual_entity_filter": null,
+    "citation_count": 0,
+    "checks": {
+      "status_match": true,
+      "entity_filter_match": true,
+      "citation_min_match": true,
+      "required_terms_match": true,
+      "citation_page_match": true,
+      "abstain_reason_present": true
+    },
+    "passed": true,
+    "result": {
+      "generated_at": "2026-07-05T18:25:42.324565+00:00",
+      "query": "How should I contact you and what are the next engagement steps?",
+      "strict_mode": true,
+      "retrieval": {
+        "query": "How should I contact you and what are the next engagement steps?",
+        "strict_mode": true,
+        "entity_filter": null,
+        "section_hint": null,
+        "min_confidence": 0.85,
+        "abstain": true,
+        "abstain_reason": "Unsupported or ambiguous query intent for strict metadata retrieval.",
+        "hits": [],
+        "generated_at": "2026-07-05T18:25:42.324190+00:00"
+      },
+      "response": {
+        "status": "abstain",
+        "answer": "I cannot provide a reliable answer under strict mode for this query.",
+        "reason": "Unsupported or ambiguous query intent for strict metadata retrieval.",
+        "citations": [],
+        "structured_answer": {}
+      }
+    }
+  }
+]

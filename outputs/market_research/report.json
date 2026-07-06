@@ -1,0 +1,382 @@
+{
+  "generated_at": "2026-07-06T19:24:05.275886+00:00",
+  "topic": "Research the Indian automotive industry and identify OEMs, Tier-1 suppliers, and component manufacturers",
+  "consultancy_context": {
+    "services_response": {
+      "status": "answered",
+      "answer": "Services provided: Warranty Analytics, Supply-Chain Risk Prediction, Dealer & Field Service Intelligence.",
+      "reason": "Answered from service-tagged chunks under strict metadata filtering.",
+      "citations": [
+        {
+          "chunk_id": "xyz_handbook_v1_p011_011_c0017",
+          "citation_anchor": "page:11",
+          "page_start": 11,
+          "page_end": 11,
+          "section": "service_descriptions",
+          "score": 0.3212,
+          "confidence": 0.88,
+          "content_preview": "3. Dealer & Field Service Intelligence Dealer networks are where the customer relationship - and a significant portion of revenue - is won or lost. Yet most OEMs lack a consistent, real-time view of what is happening across their dealer base. Our Dealer & F..."
+        },
+        {
+          "chunk_id": "xyz_handbook_v1_p009_009_c0015",
+          "citation_anchor": "page:9:table",
+          "page_start": 9,
+          "page_end": 9,
+          "section": "service_descriptions",
+          "score": 0.2937,
+          "confidence": 0.98,
+          "content_preview": "KPI | Description Supplier Risk Score | Composite score combining on-time delivery, financial health, and external signals Parts Availability | Percentage of required parts available on hand at any given time Days of Inventory | Number of days of production..."
+        },
+        {
+          "chunk_id": "xyz_handbook_v1_p011_011_c0019",
+          "citation_anchor": "page:11:table",
+          "page_start": 11,
+          "page_end": 11,
+          "section": "service_descriptions",
+          "score": 0.2646,
+          "confidence": 0.98,
+          "content_preview": "KPI | Description Sales per Dealer | Units sold per dealer over a defined period Showroom Conversion | Percentage of walk-in or lead enquiries converted to a sale Rate Finance Penetration | Share of vehicle sales where the dealer arranges financing Aftermar..."
+        },
+        {
+          "chunk_id": "xyz_handbook_v1_p007_007_c0010",
+          "citation_anchor": "page:7:table",
+          "page_start": 7,
+          "page_end": 7,
+          "section": "service_descriptions",
+          "score": 0.244,
+          "confidence": 0.98,
+          "content_preview": "KPI | Description Defects per 1,000 | Industry-standard quality metric at model and component level Vehicles MTBF | Mean Time Between Failures - tracks component reliability over time Warranty Spend per | Total warranty cost normalised per vehicle produced ..."
+        },
+        {
+          "chunk_id": "xyz_handbook_v1_p011_011_c0018",
+          "citation_anchor": "page:11",
+          "page_start": 11,
+          "page_end": 11,
+          "section": "service_descriptions",
+          "score": 0.2238,
+          "confidence": 0.88,
+          "content_preview": "ccountability and targeted coaching that drives real performance improvement. Networks that have adopted structured dealer analytics have reported 15% increases in extended-warranty sales within a year and KPI achievement rate improvements of 10-20%. KPIs T..."
+        }
+      ],
+      "structured_answer": {
+        "services": [
+          "Warranty Analytics",
+          "Supply-Chain Risk Prediction",
+          "Dealer & Field Service Intelligence"
+        ],
+        "capability_notes": []
+      }
+    },
+    "pricing_response": {
+      "status": "answered",
+      "answer": "Engagement models offered: Fixed-Price Project, Time & Materials, Revenue-Share / Success Fee, Managed Service / Subscription. Charges are described as follows: All pricing is custom-quoted after an initial scoping session; the Fixed-Price Project Defined scope delivered for a lump-sum fee. Managed Service / Monthly retainer covering hosting, Ongoing analytics with Final commercials are confirmed after discovery/scoping, so exact fixed price cards are not listed in the handbook.",
+      "reason": "Answered from pricing-tagged chunks under strict metadata filtering.",
+      "citations": [
+        {
+          "chunk_id": "xyz_handbook_v1_p016_016_c0029",
+          "citation_anchor": "page:16",
+          "page_start": 16,
+          "page_end": 16,
+          "section": "pricing_and_engagement",
+          "score": 0.7449,
+          "confidence": 0.88,
+          "content_preview": "Pricing & Engagement Models We offer flexible engagement structures to suit different client needs - from one-time project builds to long-term managed service partnerships. All pricing is custom-quoted after an initial scoping session; the table below descr..."
+        },
+        {
+          "chunk_id": "xyz_handbook_v1_p016_016_c0030",
+          "citation_anchor": "page:16:table",
+          "page_start": 16,
+          "page_end": 16,
+          "section": "pricing_and_engagement",
+          "score": 0.7057,
+          "confidence": 0.98,
+          "content_preview": "Engagement Model | Description | Best Suited For Fixed-Price Project | Defined scope delivered for a lump-sum fee. | Well-scoped requirements, first- Covers one or two phases. | time engagements Time & Materials | Iterative work billed by daily or weekly ef..."
+        }
+      ],
+      "structured_answer": {
+        "engagement_models": [
+          "Fixed-Price Project",
+          "Time & Materials",
+          "Revenue-Share / Success Fee",
+          "Managed Service / Subscription"
+        ],
+        "charge_notes": [
+          "All pricing is custom-quoted after an initial scoping session; the",
+          "Fixed-Price Project Defined scope delivered for a lump-sum fee.",
+          "Managed Service / Monthly retainer covering hosting, Ongoing analytics with",
+          "Indicatively, analytics engagements typically range from a few lakhs (for small proof-of-concepts) to several",
+          "crores of rupees for full enterprise-scale deployments.",
+          "Fixed-Price Project | Defined scope delivered for a lump-sum fee. | Well-scoped requirements, first-"
+        ]
+      }
+    }
+  },
+  "market_retrieval": {
+    "query": "Research the Indian automotive industry and identify OEMs, Tier-1 suppliers, and component manufacturers",
+    "hit_count": 8,
+    "hits": [
+      {
+        "chunk_id": "india_auto_market_v1_c00019",
+        "score": 0.7295,
+        "page_start": 0,
+        "page_end": 0,
+        "section": "industry_trends",
+        "citation_anchor": "https://www.ibef.org/industry/autocomponents-india/showcase",
+        "content_preview": "Top Auto Components Companies in India | Auto Parts Manufacturers. Get info on the top auto components companies in India from IBEF. Explore top automobile components manufacturers driving the industry forward.The company’s customer base includes virtually ...",
+        "confidence": 0.88,
+        "entity_tags": [
+          "ev",
+          "market_analysis",
+          "policy"
+        ]
+      },
+      {
+        "chunk_id": "india_auto_market_v1_c00035",
+        "score": 0.696,
+        "page_start": 0,
+        "page_end": 0,
+        "section": "market_news",
+        "citation_anchor": "https://www.autocarpro.in/interview/-plan-focus-tier-suppliers-7537",
+        "content_preview": "‘We plan to focus on Tier 1 suppliers in a big... | Autocar Professional. Industry. Passenger Vehicles. Auto Components.We also help OEMs to get involved with their Tier 2 suppliers in strategic sourcing. How you foresee the Indian automotive market turning...",
+        "confidence": 0.78,
+        "entity_tags": [
+          "market_analysis",
+          "policy"
+        ]
+      },
+      {
+        "chunk_id": "india_auto_market_v1_c00070",
+        "score": 0.696,
+        "page_start": 0,
+        "page_end": 0,
+        "section": "market_news",
+        "citation_anchor": "https://www.autocarpro.in/interview/-plan-focus-tier-suppliers-7537",
+        "content_preview": "‘We plan to focus on Tier 1 suppliers in a big... | Autocar Professional. Industry. Passenger Vehicles. Auto Components.We also help OEMs to get involved with their Tier 2 suppliers in strategic sourcing. How you foresee the Indian automotive market turning...",
+        "confidence": 0.78,
+        "entity_tags": [
+          "market_analysis",
+          "policy"
+        ]
+      },
+      {
+        "chunk_id": "india_auto_market_v1_c00057",
+        "score": 0.692,
+        "page_start": 0,
+        "page_end": 0,
+        "section": "market_news",
+        "citation_anchor": "https://auto.economictimes.indiatimes.com/news/auto-components/indias-top-5-auto-component-suppliers-set-to-enter-the-global-top-100-list/46270043",
+        "content_preview": "India's top 5 auto component suppliers set to enter the global top.... For Indian suppliers with deep relationships with such OEMs, this creates a significant opportunity to globalise either through exports or by setting up greenfield production units in th...",
+        "confidence": 0.78,
+        "entity_tags": [
+          "exports",
+          "market_analysis",
+          "policy"
+        ]
+      },
+      {
+        "chunk_id": "india_auto_market_v1_c00028",
+        "score": 0.692,
+        "page_start": 0,
+        "page_end": 0,
+        "section": "market_news",
+        "citation_anchor": "https://auto.economictimes.indiatimes.com/news/auto-components/indias-top-5-auto-component-suppliers-set-to-enter-the-global-top-100-list/46270043",
+        "content_preview": "India's top 5 auto component suppliers set to enter the global top.... For Indian suppliers with deep relationships with such OEMs, this creates a significant opportunity to globalise either through exports or by setting up greenfield production units in th...",
+        "confidence": 0.78,
+        "entity_tags": [
+          "exports",
+          "market_analysis",
+          "policy"
+        ]
+      },
+      {
+        "chunk_id": "india_auto_market_v1_c00058",
+        "score": 0.6745,
+        "page_start": 0,
+        "page_end": 0,
+        "section": "market_news",
+        "citation_anchor": "https://auto.economictimes.indiatimes.com/news/industry/indian-auto-oems-lag-in-jit-implementation-in-supply-chain-vector-consulting/109368239",
+        "content_preview": "Indian auto OEMs lag in JIT implementation in supply chain: Vector.... The India Auto industry too created auto hubs to bring suppliers closer, streamline logistics, and foster collaboration.The study drew these conclusions after examining the inventory pra...",
+        "confidence": 0.78,
+        "entity_tags": [
+          "market_analysis",
+          "policy"
+        ]
+      },
+      {
+        "chunk_id": "india_auto_market_v1_c00029",
+        "score": 0.6745,
+        "page_start": 0,
+        "page_end": 0,
+        "section": "market_news",
+        "citation_anchor": "https://auto.economictimes.indiatimes.com/news/industry/indian-auto-oems-lag-in-jit-implementation-in-supply-chain-vector-consulting/109368239",
+        "content_preview": "Indian auto OEMs lag in JIT implementation in supply chain: Vector.... The India Auto industry too created auto hubs to bring suppliers closer, streamline logistics, and foster collaboration.The study drew these conclusions after examining the inventory pra...",
+        "confidence": 0.78,
+        "entity_tags": [
+          "market_analysis",
+          "policy"
+        ]
+      },
+      {
+        "chunk_id": "india_auto_market_v1_c00067",
+        "score": 0.6744,
+        "page_start": 0,
+        "page_end": 0,
+        "section": "market_news",
+        "citation_anchor": "https://www.autocarpro.in/opinion-blogs/tariffs-trade-and-transformation-how-indias-auto-component-industry-can-navigate-global-shifts-126359",
+        "content_preview": "Tariffs, Trade, and Transformation: How India’s Auto .... May 12, 2025 · OEMs and Tier-1 suppliers are increasingly sourcing components domestically, reducing dependence on volatile global supply chains, and insulating themselves from tariff shocks.",
+        "confidence": 0.78,
+        "entity_tags": [
+          "market_analysis",
+          "policy"
+        ]
+      }
+    ]
+  },
+  "research": {
+    "organizations": [
+      {
+        "name": "Top Auto Components Companies",
+        "category": "Component Manufacturer",
+        "priority_score_0_to_100": 85,
+        "fit_explanation": "The organization comprises leading auto components manufacturers that are integral to the automotive supply chain and are expanding their presence.",
+        "supporting_citations": [
+          {
+            "chunk_id": "india_auto_market_v1_c00019",
+            "citation_anchor": "https://www.ibef.org/industry/autocomponents-india/showcase"
+          }
+        ]
+      },
+      {
+        "name": "India's Top 5 Auto Component Suppliers",
+        "category": "Component Manufacturer",
+        "priority_score_0_to_100": 80,
+        "fit_explanation": "These suppliers have established deep relationships with OEMs, providing them opportunities for globalization and expansion.",
+        "supporting_citations": [
+          {
+            "chunk_id": "india_auto_market_v1_c00057",
+            "citation_anchor": "https://auto.economictimes.indiatimes.com/news/auto-components/indias-top-5-auto-component-suppliers-set-to-enter-the-global-top-100-list/46270043"
+          }
+        ]
+      },
+      {
+        "name": "OEMs in India",
+        "category": "OEM",
+        "priority_score_0_to_100": 70,
+        "fit_explanation": "Original Equipment Manufacturers are increasingly leveraging Tier-1 suppliers and taking part in strategic sourcing, making them a central player in the industry.",
+        "supporting_citations": [
+          {
+            "chunk_id": "india_auto_market_v1_c00035",
+            "citation_anchor": "https://www.autocarpro.in/interview/-plan-focus-tier-suppliers-7537"
+          }
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Globalization of Indian Suppliers",
+        "category": "General",
+        "supporting_citations": [
+          {
+            "chunk_id": "india_auto_market_v1_c00057",
+            "citation_anchor": "https://auto.economictimes.indiatimes.com/news/auto-components/indias-top-5-auto-component-suppliers-set-to-enter-the-global-top-100-list/46270043"
+          }
+        ]
+      },
+      {
+        "description": "Supply Chain Optimization",
+        "category": "General",
+        "supporting_citations": [
+          {
+            "chunk_id": "india_auto_market_v1_c00058",
+            "citation_anchor": "https://auto.economictimes.indiatimes.com/news/industry/indian-auto-oems-lag-in-jit-implementation-in-supply-chain-vector-consulting/109368239"
+          }
+        ]
+      }
+    ],
+    "trend_summary": [
+      "Export momentum is a recurring growth lever.",
+      "Policy and incentive shifts are material for planning and investments."
+    ],
+    "assumptions": [
+      "The market will continue to evolve with a focus on domestic sourcing and minimizing reliance on international supply chains.",
+      "The demand for analytics and predictive services in warranty and supply-chain management will increase among OEMs and Tier-1 suppliers."
+    ]
+  },
+  "validation": {
+    "overall_confidence": 0.77,
+    "warnings": [
+      "Some supporting citations have confidence scores below the minimum threshold (0.74) and may influence the overall recommendations.",
+      "3 organization(s) failed strict citation-confidence gates."
+    ],
+    "validated_organizations": [
+      {
+        "name": "Top Auto Components Companies",
+        "fit_explanation": "The organization comprises leading auto components manufacturers that are integral to the automotive supply chain and are expanding their presence.",
+        "supporting_citations": [
+          {
+            "chunk_id": "india_auto_market_v1_c00019",
+            "citation_anchor": "https://www.ibef.org/industry/autocomponents-india/showcase"
+          }
+        ]
+      },
+      {
+        "name": "India's Top 5 Auto Component Suppliers",
+        "fit_explanation": "These suppliers have established deep relationships with OEMs, providing them opportunities for globalization and expansion.",
+        "supporting_citations": [
+          {
+            "chunk_id": "india_auto_market_v1_c00057",
+            "citation_anchor": "https://auto.economictimes.indiatimes.com/news/auto-components/indias-top-5-auto-component-suppliers-set-to-enter-the-global-top-100-list/46270043"
+          }
+        ]
+      },
+      {
+        "name": "OEMs in India",
+        "fit_explanation": "Original Equipment Manufacturers are increasingly leveraging Tier-1 suppliers and taking part in strategic sourcing, making them a central player in the industry.",
+        "supporting_citations": [
+          {
+            "chunk_id": "india_auto_market_v1_c00035",
+            "citation_anchor": "https://www.autocarpro.in/interview/-plan-focus-tier-suppliers-7537"
+          }
+        ]
+      }
+    ],
+    "must_review_items": [],
+    "gates": {
+      "min_citations_per_org": 2,
+      "min_confidence_per_citation": 0.74,
+      "failed_organizations": 3,
+      "results": [
+        {
+          "organization": "Top Auto Components Companies",
+          "citation_count": 1,
+          "high_confidence_citation_count": 1,
+          "min_citations_required": 2,
+          "min_confidence_required": 0.74,
+          "passes_gate": false
+        },
+        {
+          "organization": "India's Top 5 Auto Component Suppliers",
+          "citation_count": 1,
+          "high_confidence_citation_count": 1,
+          "min_citations_required": 2,
+          "min_confidence_required": 0.74,
+          "passes_gate": false
+        },
+        {
+          "organization": "OEMs in India",
+          "citation_count": 1,
+          "high_confidence_citation_count": 1,
+          "min_citations_required": 2,
+          "min_confidence_required": 0.74,
+          "passes_gate": false
+        }
+      ]
+    }
+  },
+  "scoring_rubric": {
+    "service_alignment": "Signals where analytics/forecasting, demand planning, quality analytics, or connected operations are relevant.",
+    "urgency": "Signals of immediate pressure: margin squeeze, demand volatility, recalls, compliance pressure.",
+    "execution_readiness": "Signals of digital maturity and adoption readiness.",
+    "commercial_potential": "Potential consulting scope breadth and depth."
+  }
+}

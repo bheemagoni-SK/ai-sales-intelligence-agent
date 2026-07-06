@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-07-06T19:22:29.947013+00:00",
+  "records": 40,
+  "signals": 13,
+  "skipped": 0,
+  "skipped_details": [],
+  "signals_skipped": 1,
+  "signals_skipped_details": [
+    {
+      "company_name": "Tata Motors",
+      "ticker": "TATAMOTORS.NS",
+      "reason": "no_market_data"
+    }
+  ],
+  "sources": [
+    "ACMA",
+    "Autocar Professional",
+    "BSE India",
+    "Economic Times Auto",
+    "Google News",
+    "IBEF",
+    "Moneycontrol",
+    "NSE India",
+    "SIAM",
+    "Screener"
+  ]
+}

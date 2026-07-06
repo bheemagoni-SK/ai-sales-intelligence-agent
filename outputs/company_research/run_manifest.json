@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-07-06T19:51:43.287601+00:00",
+  "market_report": "outputs/market_research/report.json",
+  "refresh_company_data": true,
+  "ingestion": {
+    "signals_file": "outputs\\phase1_company\\company_signals.json",
+    "news_file": "outputs\\phase1_company\\company_news.json",
+    "chunks_file": "outputs\\phase3_company\\company_chunks.jsonl",
+    "report_file": "outputs\\phase1_company\\company_ingestion_report.json",
+    "index_report": {
+      "generated_at": "2026-07-06T19:48:57.051237+00:00",
+      "run_id": "20260706T194846Z-2666739d",
+      "collection_name": "company_profiles_chunks",
+      "persist_dir": "outputs\\phase4\\chroma_db",
+      "source_chunks_file": "outputs\\phase3_company\\company_chunks.jsonl",
+      "source_file_hash": "bf4ec249137be6f5fe564ac7c0a58b360ff6c2ee1403d48339c5312914f31c0b",
+      "indexed_chunks": 13,
+      "total_in_collection": 13
+    }
+  },
+  "candidate_count": 17,
+  "profile_count": 17,
+  "top_n": 10,
+  "artifacts": {
+    "profiles_jsonl": "outputs\\company_research\\company_profiles.jsonl",
+    "profiles_json": "outputs\\company_research\\company_profiles.json",
+    "prioritization_json": "outputs\\company_research\\company_prioritization.json",
+    "prioritization_markdown": "outputs\\company_research\\prioritized_top10.md"
+  }
+}

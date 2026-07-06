@@ -1,0 +1,18 @@
+{
+  "topic": "Research the Indian automotive industry",
+  "phase1_records_file": "outputs\\phase1_market\\market_records.jsonl",
+  "phase1_signals_file": "outputs\\phase1_market\\market_signals.json",
+  "phase1_report_file": "outputs\\phase1_market\\fetch_report.json",
+  "phase3_chunks_file": "outputs\\phase3_market\\chunks.jsonl",
+  "phase3_report_file": "outputs\\phase3_market\\chunk_report.json",
+  "phase4_index_report": {
+    "generated_at": "2026-07-06T19:15:31.009272+00:00",
+    "run_id": "20260706T191446Z-b2db38ba",
+    "collection_name": "india_auto_market_chunks",
+    "persist_dir": "outputs\\phase4\\chroma_db",
+    "source_chunks_file": "outputs\\phase3_market\\chunks.jsonl",
+    "source_file_hash": "6d96decf1439b439aaddd1a437fe710577ad14c8996dee0ba1344365b21b7c4f",
+    "indexed_chunks": 30,
+    "total_in_collection": 30
+  }
+}

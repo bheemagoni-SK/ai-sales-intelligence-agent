@@ -1,0 +1,14 @@
+numpy
+pandas
+textblob
+agno
+duckduckgo-search
+ddgs
+openai
+yfinance
+pdfplumber
+pypdf
+pdf2image
+pytesseract
+chromadb
+sentence-transformers

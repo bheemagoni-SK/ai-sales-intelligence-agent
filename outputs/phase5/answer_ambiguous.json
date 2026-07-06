@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-07-05T18:11:21.221278+00:00",
+  "query": "What exact penalty clauses and guaranteed refund amounts do you offer?",
+  "strict_mode": true,
+  "retrieval": {
+    "query": "What exact penalty clauses and guaranteed refund amounts do you offer?",
+    "strict_mode": true,
+    "entity_filter": null,
+    "section_hint": null,
+    "min_confidence": 0.95,
+    "abstain": true,
+    "abstain_reason": "Unsupported or ambiguous query intent for strict metadata retrieval.",
+    "hits": [],
+    "generated_at": "2026-07-05T18:11:21.220608+00:00"
+  },
+  "response": {
+    "status": "abstain",
+    "answer": "I cannot provide a reliable answer under strict mode for this query.",
+    "reason": "Unsupported or ambiguous query intent for strict metadata retrieval.",
+    "citations": [],
+    "structured_answer": {}
+  }
+}

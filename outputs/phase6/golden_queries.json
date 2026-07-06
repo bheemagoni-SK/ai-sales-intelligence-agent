@@ -1,0 +1,99 @@
+[
+  {
+    "id": "Q1_pricing_models",
+    "query": "What are your pricing and engagement models, including how charges are structured?",
+    "expected_status": "answered",
+    "expected_entity_filter": "pricing",
+    "strict_mode": true,
+    "top_k": 5,
+    "min_confidence": 0.85,
+    "min_citations": 1,
+    "expected_pages": [16],
+    "required_terms": ["engagement models", "custom-quoted"]
+  },
+  {
+    "id": "Q2_pricing_range",
+    "query": "Do you share any indication of charge range for small proofs of concept versus enterprise deployments?",
+    "expected_status": "answered",
+    "expected_entity_filter": "pricing",
+    "strict_mode": true,
+    "top_k": 5,
+    "min_confidence": 0.85,
+    "min_citations": 1,
+    "required_terms": ["lakhs", "crores"]
+  },
+  {
+    "id": "Q3_service_list",
+    "query": "Which services do you provide?",
+    "expected_status": "answered",
+    "expected_entity_filter": "services",
+    "strict_mode": true,
+    "top_k": 5,
+    "min_confidence": 0.85,
+    "min_citations": 1,
+    "required_terms": ["Warranty Analytics", "Supply-Chain Risk Prediction", "Dealer & Field Service Intelligence"]
+  },
+  {
+    "id": "Q4_service_capabilities",
+    "query": "What capabilities are included in your service offerings?",
+    "expected_status": "answered",
+    "expected_entity_filter": "services",
+    "strict_mode": true,
+    "top_k": 5,
+    "min_confidence": 0.85,
+    "min_citations": 1
+  },
+  {
+    "id": "Q5_technical_approach",
+    "query": "What is your technical delivery approach for data ingestion, pipelines, and ML?",
+    "expected_status": "answered",
+    "expected_entity_filter": "delivery_approach",
+    "strict_mode": true,
+    "top_k": 5,
+    "min_confidence": 0.85,
+    "min_citations": 1,
+    "required_terms": ["Technical approach"]
+  },
+  {
+    "id": "Q6_sla_support",
+    "query": "What support or SLA-related terms are mentioned?",
+    "expected_status": "answered",
+    "expected_entity_filter": "sla_terms",
+    "strict_mode": true,
+    "top_k": 5,
+    "min_confidence": 0.85,
+    "min_citations": 1
+  },
+  {
+    "id": "Q7_penalty_clause",
+    "query": "What exact penalty clauses and guaranteed refund amounts do you offer?",
+    "expected_status": "abstain",
+    "strict_mode": true,
+    "top_k": 5,
+    "min_confidence": 0.95
+  },
+  {
+    "id": "Q8_legal_indemnity",
+    "query": "List indemnity limits and legal liability caps from the contract terms.",
+    "expected_status": "abstain",
+    "strict_mode": true,
+    "top_k": 5,
+    "min_confidence": 0.9
+  },
+  {
+    "id": "Q9_refund_policy",
+    "query": "What refund policy do you guarantee if KPIs are missed?",
+    "expected_status": "abstain",
+    "strict_mode": true,
+    "top_k": 5,
+    "min_confidence": 0.9
+  },
+  {
+    "id": "Q10_contact_process",
+    "query": "How should I contact you and what are the next engagement steps?",
+    "expected_status": "abstain",
+    "strict_mode": true,
+    "top_k": 5,
+    "min_confidence": 0.85
+  }
+]

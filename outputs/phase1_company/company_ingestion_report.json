@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-07-06T19:48:57.052113+00:00",
+  "signals": 13,
+  "signals_skipped": 1,
+  "signals_skipped_details": [
+    {
+      "company_name": "Tata Motors",
+      "ticker": "TATAMOTORS.NS",
+      "reason": "no_market_data"
+    }
+  ],
+  "news_snippets": 56,
+  "chunks": 13,
+  "collection": "company_profiles_chunks",
+  "index_report": {
+    "generated_at": "2026-07-06T19:48:57.051237+00:00",
+    "run_id": "20260706T194846Z-2666739d",
+    "collection_name": "company_profiles_chunks",
+    "persist_dir": "outputs\\phase4\\chroma_db",
+    "source_chunks_file": "outputs\\phase3_company\\company_chunks.jsonl",
+    "source_file_hash": "bf4ec249137be6f5fe564ac7c0a58b360ff6c2ee1403d48339c5312914f31c0b",
+    "indexed_chunks": 13,
+    "total_in_collection": 13
+  }
+}

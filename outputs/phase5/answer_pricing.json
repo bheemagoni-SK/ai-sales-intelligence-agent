@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-07-05T18:09:43.453944+00:00",
+  "query": "What are your pricing and engagement models, including how charges are structured?",
+  "strict_mode": true,
+  "retrieval": {
+    "query": "What are your pricing and engagement models, including how charges are structured?",
+    "strict_mode": true,
+    "entity_filter": "pricing",
+    "section_hint": "pricing_and_engagement",
+    "min_confidence": 0.85,
+    "abstain": false,
+    "abstain_reason": "",
+    "hits": [
+      {
+        "chunk_id": "xyz_handbook_v1_p016_016_c0029",
+        "score": 0.751,
+        "page_start": 16,
+        "page_end": 16,
+        "section": "pricing_and_engagement",
+        "citation_anchor": "page:16",
+        "content_preview": "Pricing & Engagement Models We offer flexible engagement structures to suit different client needs - from one-time project builds to long-term managed service partnerships. All pricing is custom-quoted after an initial scoping session; the table below descr...",
+        "confidence": 0.88,
+        "entity_tags": [
+          "delivery_approach",
+          "engagement_models",
+          "pricing",
+          "sla_terms"
+        ]
+      },
+      {
+        "chunk_id": "xyz_handbook_v1_p016_016_c0030",
+        "score": 0.6985,
+        "page_start": 16,
+        "page_end": 16,
+        "section": "pricing_and_engagement",
+        "citation_anchor": "page:16:table",
+        "content_preview": "Engagement Model | Description | Best Suited For Fixed-Price Project | Defined scope delivered for a lump-sum fee. | Well-scoped requirements, first- Covers one or two phases. | time engagements Time & Materials | Iterative work billed by daily or weekly ef...",
+        "confidence": 0.98,
+        "entity_tags": [
+          "delivery_approach",
+          "engagement_models",
+          "pricing",
+          "sla_terms"
+        ]
+      }
+    ],
+    "generated_at": "2026-07-05T18:09:43.452797+00:00"
+  },
+  "response": {
+    "status": "answered",
+    "answer": "Engagement models offered: Fixed-Price Project, Time & Materials, Revenue-Share / Success Fee, Managed Service / Subscription. Charges are described as follows: All pricing is custom-quoted after an initial scoping session; the Fixed-Price Project Defined scope delivered for a lump-sum fee. Managed Service / Monthly retainer covering hosting, Ongoing analytics with Final commercials are confirmed after discovery/scoping, so exact fixed price cards are not listed in the handbook.",
+    "reason": "Answered from pricing-tagged chunks under strict metadata filtering.",
+    "citations": [
+      {
+        "chunk_id": "xyz_handbook_v1_p016_016_c0029",
+        "citation_anchor": "page:16",
+        "page_start": 16,
+        "page_end": 16,
+        "section": "pricing_and_engagement",
+        "score": 0.751,
+        "confidence": 0.88,
+        "content_preview": "Pricing & Engagement Models We offer flexible engagement structures to suit different client needs - from one-time project builds to long-term managed service partnerships. All pricing is custom-quoted after an initial scoping session; the table below descr..."
+      },
+      {
+        "chunk_id": "xyz_handbook_v1_p016_016_c0030",
+        "citation_anchor": "page:16:table",
+        "page_start": 16,
+        "page_end": 16,
+        "section": "pricing_and_engagement",
+        "score": 0.6985,
+        "confidence": 0.98,
+        "content_preview": "Engagement Model | Description | Best Suited For Fixed-Price Project | Defined scope delivered for a lump-sum fee. | Well-scoped requirements, first- Covers one or two phases. | time engagements Time & Materials | Iterative work billed by daily or weekly ef..."
+      }
+    ],
+    "structured_answer": {
+      "engagement_models": [
+        "Fixed-Price Project",
+        "Time & Materials",
+        "Revenue-Share / Success Fee",
+        "Managed Service / Subscription"
+      ],
+      "charge_notes": [
+        "All pricing is custom-quoted after an initial scoping session; the",
+        "Fixed-Price Project Defined scope delivered for a lump-sum fee.",
+        "Managed Service / Monthly retainer covering hosting, Ongoing analytics with",
+        "Indicatively, analytics engagements typically range from a few lakhs (for small proof-of-concepts) to several",
+        "crores of rupees for full enterprise-scale deployments.",
+        "Fixed-Price Project | Defined scope delivered for a lump-sum fee. | Well-scoped requirements, first-"
+      ]
+    }
+  }
+}
